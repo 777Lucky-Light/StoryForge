@@ -1,0 +1,99 @@
+/* ============================================
+   STORYFORGE — CSS CUSTOM PROPERTIES
+   ============================================ */
+
+:root {
+  /* Color Palette — Deep Indigo/Violet Dark Theme */
+  --color-bg-primary: #07040f;
+  --color-bg-secondary: #0f0a1f;
+  --color-bg-tertiary: #170f2e;
+  --color-bg-card: rgba(23, 15, 46, 0.65);
+  --color-bg-card-hover: rgba(30, 20, 58, 0.8);
+  --color-bg-glass: rgba(15, 10, 31, 0.6);
+  --color-bg-input: rgba(23, 15, 46, 0.5);
+
+  --color-accent-primary: #a78bfa;
+  --color-accent-secondary: #7c3aed;
+  --color-accent-tertiary: #c4b5fd;
+  --color-accent-glow: rgba(167, 139, 250, 0.25);
+  --color-accent-glow-strong: rgba(167, 139, 250, 0.45);
+
+  --color-text-primary: #f0ecf9;
+  --color-text-secondary: #a8a0c0;
+  --color-text-muted: #6b6188;
+  --color-text-accent: #c4b5fd;
+
+  --color-border: rgba(167, 139, 250, 0.12);
+  --color-border-hover: rgba(167, 139, 250, 0.3);
+  --color-border-active: rgba(167, 139, 250, 0.5);
+
+  --color-success: #34d399;
+  --color-error: #f87171;
+  --color-warning: #fbbf24;
+  --color-info: #60a5fa;
+
+  /* Genre Colors */
+  --color-fantasy: #a78bfa;
+  --color-scifi: #60a5fa;
+  --color-mystery: #f59e0b;
+  --color-romance: #f472b6;
+  --color-horror: #ef4444;
+  --color-adventure: #34d399;
+
+  /* Spacing */
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --space-2xl: 3rem;
+  --space-3xl: 4rem;
+  --space-4xl: 6rem;
+
+  /* Typography */
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 2rem;
+  --text-4xl: 2.5rem;
+  --text-5xl: 3.5rem;
+  --text-6xl: 4.5rem;
+
+  --leading-tight: 1.15;
+  --leading-normal: 1.6;
+  --leading-relaxed: 1.8;
+
+  /* Border Radius */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 14px rgba(0, 0, 0, 0.35);
+  --shadow-lg: 0 10px 40px rgba(0, 0, 0, 0.45);
+  --shadow-xl: 0 20px 60px rgba(0, 0, 0, 0.55);
+  --shadow-glow: 0 0 30px var(--color-accent-glow);
+  --shadow-glow-strong: 0 0 60px var(--color-accent-glow-strong);
+
+  /* Transitions */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --duration-fast: 150ms;
+  --duration-normal: 250ms;
+  --duration-slow: 400ms;
+
+  /* Glass */
+  --glass-blur: 20px;
+  --glass-border: 1px solid var(--color-border);
+}
